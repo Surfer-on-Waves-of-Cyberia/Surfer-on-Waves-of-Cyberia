@@ -20,7 +20,6 @@
 
 * **[robot-swarm](https://github.com/Surfer-on-Waves-of-Cyberia/robot-swarm)** — Swarm simulation exploring distributed systems concepts (`Java`, `MQTT`, `REST`, `RPC`).
 * **[astar-pfadplanung](https://github.com/Surfer-on-Waves-of-Cyberia/astar-pfadplanung)** — Pathfinding robotics project (`C++`).
-* **[campus_dungeon](https://github.com/Surfer-on-Waves-of-Cyberia/campus_dungeon)** — Legacy university game project (`Java`).
 
 ### `$ ./checks.sh`
 
