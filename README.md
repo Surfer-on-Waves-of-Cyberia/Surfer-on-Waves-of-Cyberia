@@ -22,6 +22,12 @@
 * **[astar-pfadplanung](https://github.com/Surfer-on-Waves-of-Cyberia/astar-pfadplanung)** — Pathfinding robotics project (`C++`).
 * **[campus_dungeon](https://github.com/Surfer-on-Waves-of-Cyberia/campus_dungeon)** — Legacy university game project (`Java`).
 
+### `$ ./checks.sh`
+
+- `local-first`: data, tooling, and drafts live on disk before any platform layer.
+- `low-overhead`: prefer plain text, deterministic builds, and explicit trade-offs over bloat.
+- `cross-domain`: treat code, pedagogy, writing, and cultural memory as one system.
+
 ### `$ cat ./stack.conf`
 
 `Python` · `Java` · `JavaScript` · `Bash` · `SQL` · `HTML / CSS` · `Linux` · `Docker` · `Git`
